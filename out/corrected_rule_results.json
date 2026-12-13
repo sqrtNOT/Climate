@@ -1,0 +1,32 @@
+{
+  "c_C_per_km_vs_trend": 4.78,
+  "c_C_per_km_vs_raw": 4.78,
+  "bands_above_500m": {
+    "tropics": {
+      "lawton_bias_C": -1.7,
+      "corrected_bias_C": 0.17,
+      "lawton_rms_C": 3.53,
+      "corrected_rms_C": 0.32
+    },
+    "subtropics": {
+      "lawton_bias_C": 4.87,
+      "corrected_bias_C": 0.18,
+      "lawton_rms_C": 6.17,
+      "corrected_rms_C": 0.51
+    },
+    "mid": {
+      "lawton_bias_C": 4.52,
+      "corrected_bias_C": 0.54,
+      "lawton_rms_C": 5.4,
+      "corrected_rms_C": 0.75
+    },
+    "high": {
+      "lawton_bias_C": 1.27,
+      "corrected_bias_C": -1.37,
+      "lawton_rms_C": 4.26,
+      "corrected_rms_C": 3.33
+    }
+  },
+  "rms_vs_actual_above_500m_lawton": 5.54,
+  "rms_vs_actual_above_500m_corrected": 2.94
+}
