@@ -1,0 +1,48 @@
+{
+  "rule_k100": {
+    "land >= 500 m": {
+      "mean_C": 2.23,
+      "rmse_C": 5.38,
+      "cells": 208905
+    },
+    "tropics 0-23.5": {
+      "mean_C": -0.89,
+      "rmse_C": 3.5,
+      "cells": 57348
+    },
+    "subtropics 23.5-35": {
+      "mean_C": 5.85,
+      "rmse_C": 7.07,
+      "cells": 39027
+    },
+    "mid-latitudes 35-50": {
+      "mean_C": 3.58,
+      "rmse_C": 5.66,
+      "cells": 52221
+    },
+    "high 50-70": {
+      "mean_C": 2.25,
+      "rmse_C": 5.88,
+      "cells": 51193
+    }
+  },
+  "best_k": {
+    "land >= 500 m": 145.0,
+    "tropics 0-23.5": 110.0,
+    "subtropics 23.5-35": 165.0,
+    "mid-latitudes 35-50": 155.0,
+    "high 50-70": 120.0
+  },
+  "lapse_C_per_km": {
+    "tropics 0-23.5": -4.75,
+    "subtropics 23.5-35": -4.5,
+    "mid-latitudes 35-50": -4.11,
+    "high 50-70": -6.42
+  },
+  "rule_implied_C_per_km": {
+    "tropics 0-23.5": 1.5,
+    "subtropics 23.5-35": 7.22,
+    "mid-latitudes 35-50": 5.58,
+    "high 50-70": 9.99
+  }
+}
