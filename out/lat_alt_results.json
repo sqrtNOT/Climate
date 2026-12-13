@@ -1,0 +1,24 @@
+{
+  "tropics": {
+    "median_k_m_per_deg": 80.0,
+    "lapse_C_per_km": 4.44,
+    "sea_level_C_per_deg": 0.006
+  },
+  "subtropics": {
+    "median_k_m_per_deg": 232.0,
+    "lapse_C_per_km": 3.03,
+    "sea_level_C_per_deg": 0.683
+  },
+  "mid": {
+    "median_k_m_per_deg": 148.0,
+    "lapse_C_per_km": 4.18,
+    "sea_level_C_per_deg": 0.515
+  },
+  "high": {
+    "median_k_m_per_deg": 172.0,
+    "lapse_C_per_km": 5.48,
+    "sea_level_C_per_deg": 0.998
+  },
+  "coverage_pct_of_land": 99.5,
+  "residual_rmse_C": 2.55
+}
