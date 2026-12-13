@@ -1,0 +1,31 @@
+{
+  "tropics": {
+    "cooling_C_per_km": 4.67,
+    "sea_level_cooling_C_per_deg": 0.032,
+    "implied_m_per_deg": 76,
+    "median_r2": 0.88,
+    "trend_minus_lawton_C_above_500m": -1.7
+  },
+  "subtropics": {
+    "cooling_C_per_km": 4.5,
+    "sea_level_cooling_C_per_deg": 0.663,
+    "implied_m_per_deg": 158,
+    "median_r2": 0.84,
+    "trend_minus_lawton_C_above_500m": 4.87
+  },
+  "mid": {
+    "cooling_C_per_km": 4.69,
+    "sea_level_cooling_C_per_deg": 0.705,
+    "implied_m_per_deg": 153,
+    "median_r2": 0.68,
+    "trend_minus_lawton_C_above_500m": 4.52
+  },
+  "high": {
+    "cooling_C_per_km": 5.37,
+    "sea_level_cooling_C_per_deg": 0.811,
+    "implied_m_per_deg": 150,
+    "median_r2": 0.32,
+    "trend_minus_lawton_C_above_500m": 1.27
+  },
+  "residual_rmse_C": 2.64
+}
